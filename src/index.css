@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  /* Custom colors for students to use easily */
+  --color-accent-emerald: var(--color-emerald-400);
+  --color-accent-cyan: var(--color-cyan-400);
+  --color-accent-violet: var(--color-violet-500);
+  --color-brand-100: #c4e2f5;
+  --color-brand-300: #4bb8fa;
+  --color-brand-500: #1591dc;
+  --color-brand-700: #2c5ead;
+  --color-ungu-100: #f5f3ff;
+  --color-ungu-200: #ddd6fe;
+  --color-ungu-300: #a78bfa;
+  --color-ungu-400: #8b5cf6;
+  --color-ungu-500: #7c3aed;
+  --color-ungu-600: #6d28d9;
+  --color-ungu-700: #5b21b6;
+  --color-ungu-800: #4c1d95;
+  --color-ungu-900: #3e1d79;
+  --color-kuning-100: #fefce8;
+  --color-kuning-200: #fef9c3;
+  --color-kuning-300: #fde047;
+  --color-kuning-400: #facc15;
+  --color-kuning-500: #eab308;
+  --color-kuning-600: #ca8a04;
+  --color-kuning-700: #a16207;
+  --color-kuning-800: #854d0e;
+  --color-kuning-900: #713f12;
+
+  /* Custom animation keyframes for ShinyText */
+  @keyframes shine {
+    0% {
+      background-position: 200% center;
+    }
+    100% {
+      background-position: -200% center;
+    }
+  }
+
+  --animate-shine: shine 6s linear infinite;
+}
+
+.shiny-text {
+  display: inline-block;
+
+  background: linear-gradient(90deg, #c4e2f5, #4bb8fa, #1591dc, #c4e2f5);
+
+  background-size: 200% auto;
+
+  color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+
+  animation: var(--animate-shine);
+}
+
+/* Base Body Styles */
+body {
+  margin: 0;
+  background-color: #09090b; /* zinc-950 */
+  color: #a1a1aa; /* zinc-400 */
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+}
+
+/* Custom selection styling */
+::selection {
+  background-color: rgba(16, 185, 129, 0.2); /* Emerald highlight */
+  color: #1591dc;
+}
+
+/* Simple scrollbar design */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #09090b;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
